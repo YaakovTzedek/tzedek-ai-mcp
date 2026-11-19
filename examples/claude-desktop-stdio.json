@@ -1,0 +1,1 @@
+{ "mcpServers": { "tzedek-ai": { "command": "npx", "args": ["-y", "mcp-remote", "https://tzedek.me/mcp"] } } }

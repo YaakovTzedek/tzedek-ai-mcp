@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YaakovTzedek/tzedek-ai-mcp",
+  "title": "Learn AI with Yaakov Tzedek",
+  "description": "Search and read practical AI guides, AI courses, learning paths and AI news from tzedek.me.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tzedek.me/en/mcp",
+  "repository": {
+    "url": "https://github.com/YaakovTzedek/tzedek-ai-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tzedek.me/mcp"
+    }
+  ]
+}

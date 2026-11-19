@@ -1,0 +1,14 @@
+{
+  "name": "tzedek-ai-mcp",
+  "version": "1.0.0",
+  "description": "stdio bridge to the Learn AI MCP server by Yaakov Tzedek (https://tzedek.me/mcp): AI guides, courses, learning paths and AI news.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "tzedek-ai-mcp": "bin/tzedek-ai-mcp.js" },
+  "files": ["bin"],
+  "engines": { "node": ">=18" },
+  "homepage": "https://tzedek.me/en/mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/YaakovTzedek/tzedek-ai-mcp.git", "directory": "bridge" },
+  "keywords": ["mcp", "model-context-protocol", "ai", "learn-ai", "claude", "chatgpt", "ai-courses"],
+  "mcpName": "io.github.YaakovTzedek/tzedek-ai-mcp"
+}
