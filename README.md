@@ -135,6 +135,14 @@ Built by [Yaakov Tzedek](https://tzedek.me/en/about), an AI lecturer and impleme
 
 `server.json` describes this server for the [official MCP Registry](https://registry.modelcontextprotocol.io).
 
+## Cursor marketplace plugin
+
+This repository also contains the Cursor / Grok Bot plugin wrapper (`plugin.json`, `mcp.json`, `assets/logo.png`). It only points the client at the hosted server. There is nothing to install and no API key.
+
+- Docs: https://tzedek.me/en/mcp
+- Privacy: https://tzedek.me/en/privacy
+- Support: office@tzedek.media or https://tzedek.me/en/contact
+
 ## License
 
 [MIT](LICENSE) for the code and configuration in this repository. The guides and courses themselves remain © Yaakov Tzedek; the server lets assistants read and cite them with a link.

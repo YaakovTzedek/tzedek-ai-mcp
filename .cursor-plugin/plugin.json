@@ -1,0 +1,23 @@
+{
+  "name": "tzedek-ai",
+  "displayName": "Learn AI with Yaakov Tzedek",
+  "version": "1.0.0",
+  "description": "Search and read practical AI guides, courses, learning paths and AI news from tzedek.me, in English and Hebrew. Free, no sign-in.",
+  "author": {
+    "name": "Yaakov Tzedek",
+    "email": "office@tzedek.media"
+  },
+  "homepage": "https://tzedek.me/en/mcp",
+  "repository": "https://github.com/YaakovTzedek/tzedek-ai-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai",
+    "guides",
+    "courses",
+    "learning",
+    "ai-tv",
+    "mcp",
+    "tzedek"
+  ],
+  "logo": "assets/logo.png"
+}
