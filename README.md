@@ -7,6 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Install in Cursor](https://img.shields.io/badge/Cursor-Install-black?logo=cursor)](cursor://anysphere.cursor-deeplink/mcp/install?name=tzedek-ai&config=eyJ1cmwiOiJodHRwczovL3R6ZWRlay5tZS9tY3AifQ==)
 [![Install in VS Code](https://img.shields.io/badge/VS%20Code-Install-007ACC?logo=visualstudiocode)](https://vscode.dev/redirect/mcp/install?name=tzedek-ai&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Ftzedek.me%2Fmcp%22%7D)
+[![Learn AI with Yaakov Tzedek MCP connector](https://glama.ai/mcp/connectors/io.github.YaakovTzedek/tzedek-ai-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.YaakovTzedek/tzedek-ai-mcp)
 
 **A free, public Model Context Protocol (MCP) server that teaches AI.** Connect it to Claude, ChatGPT, Cursor, VS Code, Grok or any MCP client, and your AI assistant can search and read practical AI guides, browse AI courses with their full syllabus, build a learning path for your goal, and brief you on the latest AI news. All content comes from [tzedek.me](https://tzedek.me/en), the site of Yaakov Tzedek, an Israeli AI lecturer and implementer. Every answer links back to its source.
 
